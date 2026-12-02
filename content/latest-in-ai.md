@@ -2,6 +2,24 @@
 
 Discover the innovations and developments shaping the future of AI — thoughtfully explored and carefully curated.
 
+## 30 November 2026
+### ✨ Mistral Multimodal Embed (Clipstral) — One Embedding Space for Images, Videos and Text
+*![Category](https://img.shields.io/badge/AI_Models-0D9488)* 
+
+Mistral introduces **Multimodal Embed (Clipstral)**, an open-weight 1.24B-parameter embedding model that brings images, videos and multilingual text into a shared 1,024-dimensional embedding space. This enables something particularly useful: searching videos and images using natural-language queries, finding visually similar content using an image, and even performing zero-shot classification without training a dedicated classifier.
+
+What makes Clipstral interesting is how it handles real-world media. Its vision encoder supports native image resolutions and aspect ratios, its video encoder captures relationships across frames, and its multilingual text encoder supports arbitrary-length text without a fixed context limit. Mistral reports strong image and video retrieval performance against considerably larger open-weight models.
+
+**Why it matters:** Multimodal RAG no longer needs to be limited to text extracted from images or video transcripts. Clipstral enables direct cross-modal retrieval, opening up possibilities for visual knowledge bases, enterprise video search, industrial inspection, media discovery and dataset curation. Its Apache 2.0 licence and ability to run on-premises or in a private VPC also make it interesting for enterprise adoption.
+
+**Explore:**
+- [Official announcement](https://mistral.ai/news/mistral-multimodal-embed/)
+- [GitHub – Implementation and demos](https://github.com/mistral/mistral-multimodal-embed)
+- [Hugging Face – Model weights](https://huggingface.co/mistralai/mistral-multimodal-embed-1B)
+- [Technical documentation](https://docs.mistral.ai/models/mistral-multimodal-embed)
+
+---
+
 ## 27 November 2026
 ### ✨ The Agent Lake – LangChain's Vision for Continuous Agent Improvement
 *![Category](https://img.shields.io/badge/AI_Infrastructure-0D9488)*
