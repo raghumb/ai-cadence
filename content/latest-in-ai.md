@@ -2,6 +2,37 @@
 
 Discover the innovations and developments shaping the future of AI — thoughtfully explored and carefully curated.
 
+## 01 December 2026
+### ✨ Amazon Ergo – Open-Weight Frontier Model for Agentic Coding
+*![Category](https://img.shields.io/badge/AI_Models-0D9488)* 
+
+Amazon has entered the frontier open-weight model race with **Ergo**, an agentic reasoning model developed by Amazon Frontier Model Research (FMR). Unlike general-purpose conversational models, Ergo is purpose-built for software engineering, enterprise agents, and complex, long-running workflows.
+
+What makes Ergo particularly interesting is its combination of scale and inference efficiency. It uses a **Mixture-of-Experts (MoE)** architecture with 1.1 trillion total parameters, activating just 55 billion per token. It supports a 1-million-token context window and up to 128K output tokens.
+
+A few highlights:
+
+- **Agentic coding:** Strong performance on DeepSWE, FrontierSWE v2, Terminal-Bench 4.0 and other coding benchmarks.
+- **Inference speed:** Over 400 output tokens/sec on Amazon Bedrock using Trainium3.
+- **Cost efficiency:** $1 per million input tokens and $3 per million output tokens.
+- **Open weights:** Download, self-host, fine-tune and customize, including commercial applications under Amazon's open-weights license.
+- **Agent ecosystem:** Available through Amazon Bedrock and Kiro, with support for workflows involving Codex, Claude Code and OpenCode.
+
+An especially interesting development is its Turbo mode, which combines Trainium3 with specialized SRAM-based Trainium3SR hardware to reach a claimed 2,200 output tokens/sec in limited preview.
+
+**Why it matters:**
+
+Amazon is making a strategic move beyond providing infrastructure for third-party foundation models. With Ergo, it is combining its own frontier model, custom AI silicon, and cloud inference infrastructure into an integrated platform for agentic workloads.
+
+The bigger takeaway: the competition is increasingly shifting from building models that generate impressive responses to building models that can reliably execute complex, multi-step work at speed and economically.
+
+**Explore:**
+- [Official announcement – Introducing Amazon Ergo](https://www.aboutamazon.com/amazon-ergo)
+- [Amazon Ergo on Amazon Bedrock](https://aws.amazon.com/products/ergo/)
+- [Model card and technical specifications](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+
+---
+
 ## 30 November 2026
 ### ✨ Mistral Multimodal Embed (Clipstral) — One Embedding Space for Images, Videos and Text
 *![Category](https://img.shields.io/badge/AI_Models-0D9488)* 
